@@ -3,7 +3,7 @@
 
 #### [Diseño de la solución](Diseño-de-la-solución)
 
-#### Diseño e implementación del case 
+#### [Diseño e implementación del case](Diseño-e-implementación-del-case) 
 
 * Diseño corte 3d o corte láser
 
