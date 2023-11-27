@@ -10,12 +10,12 @@ Desarrollar e implementar electroestaciones para patinetas eléctricas abordando
 1. Implementar estaciones de carga rápida, garantizando la seguridad de los usuarios.
 2. Investigar e implementar tecnologías de batería más eficientes y sostenibles para mejorar la autonomía y tiempos de carga de las patinetas eléctricas.
 
-### Alcance
+## Alcance
 
 - Desarrollo e implementación de estaciones de carga rápida.
 - Integración de un sistema de seguridad avanzado con módulos RFID para la identificación y autorización de usuarios.
 
-### Roadmap 
+## Roadmap 
 
 El roadmap del proyecto se estructurará en las siguientes fases:
 
