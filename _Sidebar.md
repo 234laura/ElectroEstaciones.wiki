@@ -6,7 +6,7 @@
 
 * Alcance
 
-* Ruta o Roadmap o Cronograma
+* Roadmap 
 ----------
 #### Diseño de la solución (Página)
 
