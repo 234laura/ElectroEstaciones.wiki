@@ -1,7 +1,7 @@
 
 #### [Contexto](Contexto)
 
-#### [Diseño de la solución](Diseño de la solución)
+#### [Diseño de la solución](Diseño-de-la-solución)
 
 #### Diseño e implementación del case 
 
