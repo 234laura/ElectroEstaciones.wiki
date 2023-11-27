@@ -1,22 +1,8 @@
-#### Contexto
+
 #### [Contexto](Contexto)
 
-* Problemática
+#### [Diseño de la solución](Diseño de la solución)
 
-* Objetivos
-
-* Alcance
-
-* Roadmap 
-----------
-#### Diseño de la solución (Página)
-
-* Diagramas de caja negra (abstractos)
-
-* Diagramas tecnológicos
-
-* Diagrama de flujo general del proyecto (cómo interactúa con el usuario final)
-----------
 #### Diseño e implementación del case 
 
 * Diseño corte 3d o corte láser
