@@ -25,6 +25,7 @@ Se encontraron dificultades durante la etapa de diseño del circuito del solenoi
 ![CircuitoMontado (1)](https://github.com/234laura/ElectroEstaciones/assets/95302864/742424e7-fb69-4274-8c80-f8fb1f40a7b0)
 
 - **Materiales usados para la electroestación**
+
 Los materiales utilizados en la construcción de la estación de carga incluyen láminas de metal y madera. Se enfrentaron dificultades durante el proceso, especialmente en la soldadura y el corte preciso de las piezas de madera. Estos desafíos fueron superados para lograr la construcción exitosa de la estación.
 
 ![EstaciónCreación (2)](https://github.com/234laura/ElectroEstaciones/assets/95302864/6cf068d3-f69b-466c-8976-7aa58dcf3135)
