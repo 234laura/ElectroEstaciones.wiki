@@ -18,5 +18,8 @@ Explorar oportunidades de integración con sistemas de transporte público, como
 
    - Adopción de Tecnologías Emergentes:
 Mantenerse actualizado sobre tecnologías emergentes en el ámbito de la movilidad eléctrica. Investigar y considerar la adopción de nuevas tecnologías, como baterías más eficientes, sistemas de carga ultrarrápida, o mejoras en la experiencia del usuario.
+   - Mejora del diseño y materiales usados en la electroestación:
+El diseño puede ser más amigable con el usuario y también usar materiales más seguros tanto para condiciones climáticas fuertes como de seguridad antirobos.
+
 
 * Referentes
