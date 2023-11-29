@@ -23,3 +23,9 @@ El diseño puede ser más amigable con el usuario y también usar materiales má
 
 
 * Referentes
+
+Ministerio de Minas y Energía. (s. f.). https://minenergia.gov.co/
+
+Wendlers. (s. f.). GitHub - Wendlers/micropython-MFRC522: (Micro)Python class to access the MFRC522 RFID Reader. GitHub. https://github.com/wendlers/micropython-mfrc522/tree/master
+
+Mobility, S. O. A. (s. f.). Sistema – Auteco Mobility. Sitio Oficial Auteco Mobility. https://www.autecomobility.com/patinetas-
