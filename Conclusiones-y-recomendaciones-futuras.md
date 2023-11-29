@@ -7,12 +7,11 @@ Considerar la expansión de la infraestructura de electroestaciones a áreas adi
    - Integración con Transporte Público:
 Explorar oportunidades de integración con sistemas de transporte público, como estaciones de metro, autobuses o trenes. Esta integración puede mejorar la movilidad multimodal y proporcionar a los usuarios opciones de transporte más eficientes y sostenibles.
 
-Adopción de Tecnologías Emergentes:
+   - Adopción de Tecnologías Emergentes:
 Mantenerse actualizado sobre tecnologías emergentes en el ámbito de la movilidad eléctrica. Investigar y considerar la adopción de nuevas tecnologías, como baterías más eficientes, sistemas de carga ultrarrápida, o mejoras en la experiencia del usuario.
 
-Programas de Concientización:
-Desarrollar programas de concientización para educar a la comunidad sobre la
-
+   - Programas de Concientización:
+Desarrollar programas de concientización para educar a la comunidad sobre el uso de 
 
 
 * Referentes
