@@ -10,8 +10,4 @@ Explorar oportunidades de integración con sistemas de transporte público, como
    - Adopción de Tecnologías Emergentes:
 Mantenerse actualizado sobre tecnologías emergentes en el ámbito de la movilidad eléctrica. Investigar y considerar la adopción de nuevas tecnologías, como baterías más eficientes, sistemas de carga ultrarrápida, o mejoras en la experiencia del usuario.
 
-   - Programas de Concientización:
-Desarrollar programas de concientización para educar a la comunidad sobre el uso de 
-
-
 * Referentes
