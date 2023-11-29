@@ -1,4 +1,7 @@
 ###  Imágenes sobre los diseños creados (papel/tablero) sobre las tecnologías a usar:
+
+Se captura el proceso de los diseños concebidos durante las clase de taller de ingeniería electrónica.
+
 - **Circuito Solenoide**
 
 ![CircuitoSolenoide](https://github.com/234laura/ElectroEstaciones/assets/95302864/6573d43b-a7c8-41f8-b5e4-0a3e387f689e)
