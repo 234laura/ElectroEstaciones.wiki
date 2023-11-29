@@ -11,3 +11,4 @@ Las patinetas eléctricas han experimentado un notable aumento en su adopción c
 ## Poster
 ![POSTERELECTROESTACIONES_ZAMBRANO_ORDUZ_COJO (1)](https://github.com/234laura/ElectroEstaciones/assets/95302864/0cbeec17-b8d8-4499-8834-95fd2852491a)
 ## Implementación del proyecto
+![IMG-20231129-WA0006](https://github.com/234laura/ElectroEstaciones/assets/95302864/7e16e6ed-fcb5-455a-b44f-ea278e2d12cc)
