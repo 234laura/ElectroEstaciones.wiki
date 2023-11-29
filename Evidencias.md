@@ -1,6 +1,6 @@
 ### Información importante del proyecto
 
-- **Errores con la conexión en serie de baterías**
+- **Conexión en serie de baterías**
 
 Se ha identificado un problema crítico relacionado con la conexión de las baterías, lo cual resulta en un cortocircuito y daño al módulo de protección de carga y descarga del circuito. Para garantizar el correcto funcionamiento, es imperativo corregir la configuración de las baterías, conectándolas correctamente en paralelo en lugar de en serie.
 
@@ -14,15 +14,27 @@ Imagen de la conexión correcta:
 
 - **Programación del Módulo RFID**
 
-Se experimentaron dificultades en la programación inicial y la correcta configuración de los pines del módulo RFID. La lectura de la dirección de la tarjeta no generaba resultados. Además, se identificó que la ausencia de un transistor en el buzzer también afectaba el funcionamiento inicial. Sin embargo, después de implementar la librería adecuada, realizar las conexiones correctas a los pines y agregar el transistor necesario al buzzer, se logró resolver estos problemas.
+Se experimentaron dificultades en la programación inicial y la correcta configuración de los pines del módulo RFID. La lectura de la dirección de la tarjeta no generaba resultados. Además, se identificó que la ausencia de un transistor en el buzzer también afectaba el funcionamiento inicial. Sin embargo, después de implementar la librería adecuada, realizar las conexiones correctas a los pines y agregar el transistor necesario al buzzer, se logró resolver estos problemas. A continuación una imagen que permite visualizar dichos errores que estabamos cometiendo:
 
 ![Modulo RIFD](https://github.com/234laura/ElectroEstaciones/assets/95302864/e3982174-5b5c-4dca-b3c3-b5d9bdc184a1) 
 
 - **Circuito**
 
-Se encontraron dificultades durante la etapa de diseño del circuito del solenoide, lo que resultó en la quema de dos diodos. Después de identificar y corregir estos errores, el solenoide funcionó correctamente. Así mismo, se pudo hacer la correcta integración del solenoide con el modulo RFID, el buzzer y los led.
+Se encontraron dificultades durante la etapa de diseño del circuito del solenoide, lo que resultó en la quema de dos diodos. Después de identificar y corregir estos errores, el solenoide funcionó correctamente. Así mismo, se pudo hacer la correcta integración del solenoide con el modulo RFID, el buzzer y los led. 
+
+Esta es una imagen del circuito integrado:
 
 ![CircuitoMontado (1)](https://github.com/234laura/ElectroEstaciones/assets/95302864/742424e7-fb69-4274-8c80-f8fb1f40a7b0)
+
+
+- **PCB**
+
+En el proceso de diseño de la PCB, un error al seleccionar el microcontrolador generó complicaciones, obligándonos a realizar puentes con cables y cortes en la PCB existente. A pesar de estos contratiempos, el sistema finalmente funcionó correctamente.
+
+Esta es una imagen del proceso:
+
+![Soldando la PCB](https://github.com/234laura/ElectroEstaciones/assets/95302864/bbb60e42-b543-4925-b199-44f9391736cc)
+
 
 - **Materiales usados para la electroestación**
 
