@@ -8,6 +8,4 @@
 
 * Diagrama de flujo general del proyecto
 
-![Diagrama en blanco (1)](https://github.com/234laura/ElectroEstaciones/assets/95302864/05b0f480-348b-4d14-84b3-ed769157fe1f)
-
- 
+![Diagrama](https://github.com/234laura/ElectroEstaciones/assets/95302864/60ad5998-cef5-497a-9bca-7c1cd839a1fc)
