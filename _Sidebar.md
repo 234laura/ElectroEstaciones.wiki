@@ -1,5 +1,5 @@
 
-#### 0. [Home](ElectroEstaciones/wiki)
+#### 0. [Home](https://github.com/234laura/ElectroEstaciones/wiki)
 
 #### 1. [Contexto](Contexto)
 
