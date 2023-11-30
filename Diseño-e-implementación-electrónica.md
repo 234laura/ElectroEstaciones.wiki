@@ -18,7 +18,7 @@ Se captura el proceso de los diseños concebidos durante las clase de taller de 
 
 - **Diseño esquemático del circuito en pdf y png**
 
-[Esquematico en pdf](https://github.com/234laura/ElectroEstaciones/blob/14776164fabc0b8d9395b972e33b46389ea7feb9/PCB/PCBesquematico.pdff)
+[Esquematico en pdf](https://github.com/234laura/ElectroEstaciones/blob/14776164fabc0b8d9395b972e33b46389ea7feb9/PCB/PCBesquematico.pdf)
 
 <img width="689" alt="Foto Esquema Circuito" src="https://github.com/234laura/ElectroEstaciones/assets/95302864/08adebbf-26c1-4e35-9c69-5f29b3bdfd7a">
 
