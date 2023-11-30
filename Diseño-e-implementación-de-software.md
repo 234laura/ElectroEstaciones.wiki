@@ -1,5 +1,8 @@
 ### Diagramas de flujo sobre las diferentes tareas que realiza el proyecto
 
+![Blank diagram](https://github.com/234laura/ElectroEstaciones/assets/95302864/b16e254b-5bf4-4fa1-b58c-dbfa2940b5a8)
+
+
 ### Código sobre las diferentes pruebas unitarias de sensores y actuadores
 El siguiente código permite que el módulo RIFD lea la tarjeta y de acuerdo a si tiene acesso o no, abra el solenoide. Así mismo, enciende un led ya sea verde para dar acceso o rojo para negar dicho acceso.
 ```py
@@ -14,6 +17,7 @@ sck=Pin(18, Pin.OUT)
 mosi=Pin(23, Pin.OUT)
 miso=Pin(19, Pin.OUT)
 sda=Pin(21, Pin.OUT)
+
 rst=Pin(22, Pin.OUT)
 spi=SPI(2, baudrate=100000, polarity=0, phase=0, sck=sck, mosi=mosi, miso=miso)
 card1="0x7208ed72"
