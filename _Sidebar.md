@@ -1,14 +1,16 @@
 
-#### [Contexto](Contexto)
+#### 0. [Home](wiki)
 
-#### [Diseño de la solución](Diseño-de-la-solución)
+#### 1. [Contexto](Contexto)
 
-#### [Diseño e implementación de software](Diseño-e-implementación-de-software) 
+#### 2. [Diseño de la solución](Diseño-de-la-solución)
 
-#### [Diseño e implementación del case](Diseño-e-implementación-del-case) 
+#### 3. [Diseño e implementación de software](Diseño-e-implementación-de-software) 
 
-#### [Diseño e implementación electrónica](Diseño-e-implementación-electrónica) 
+#### 4. [Diseño e implementación del case](Diseño-e-implementación-del-case) 
 
-#### [Evidencias](Evidencias) 
+#### 5. [Diseño e implementación electrónica](Diseño-e-implementación-electrónica) 
 
-#### [Conclusiones y recomendaciones futuras](Conclusiones-y-recomendaciones-futuras) 
+#### 6. [Evidencias](Evidencias) 
+
+#### 7. [Conclusiones y recomendaciones futuras](Conclusiones-y-recomendaciones-futuras) 
