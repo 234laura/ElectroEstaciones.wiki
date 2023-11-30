@@ -15,3 +15,7 @@ Versión detallada del diagrama de caja negra, incluyendo aspectos tecnológicos
 Este permite visualizar cómo interactúa el usuario con la estación.
 
 ![Diagrama](https://github.com/234laura/ElectroEstaciones/assets/95302864/60ad5998-cef5-497a-9bca-7c1cd839a1fc)
+
+* Diagrama de flujo general tareas realizadas
+
+Este diagrama muestra las tareas realizadas por la electroestacion
