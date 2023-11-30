@@ -19,3 +19,5 @@ Este permite visualizar cómo interactúa el usuario con la estación.
 * Diagrama de flujo general tareas realizadas
 
 Este diagrama muestra las tareas realizadas por la electroestacion
+
+![Blank diagram.png](https://github.com/234laura/ElectroEstaciones/blob/main/Blank%20diagram.png)
