@@ -14,4 +14,4 @@ Las patinetas eléctricas han experimentado un notable aumento en su adopción c
 
 ![IMG-20231129-WA0006](https://github.com/234laura/ElectroEstaciones/assets/95302864/7e16e6ed-fcb5-455a-b44f-ea278e2d12cc)
 
-[Video Electroestaciones(https://youtu.be/bnq2NifePto?si=ZcIgj96KmcA_G7vN)
+[Video Electroestaciones](https://youtu.be/bnq2NifePto?si=ZcIgj96KmcA_G7vN)
